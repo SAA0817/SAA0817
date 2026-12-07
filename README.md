@@ -1,45 +1,25 @@
-👋 Hi, I'm Junqi Mao!
+<h1 align="center">Junqi Mao</h1>
 
-🚀 Passionate about AI, competitive programming, and computational medicine.
+<p align="center">
+  <strong>M.S. in Computer Science · NYU Courant</strong><br>
+  B.S. in Statistics · Shandong University
+</p>
 
-🎓 Bachelor's in Statistics (Data Science & AI), Shandong University.
+<p align="center">
+  <a href="https://codeforces.com/profile/SAA0817">Codeforces</a> &nbsp;·&nbsp;
+  <a href="https://github.com/SAA0817?tab=repositories">GitHub repositories</a> &nbsp;·&nbsp;
+  <a href="#selected-projects">Selected projects</a>
+</p>
 
-🏆 ICPC Regional Silver Medalist
+I’m a computer science master’s student at NYU Courant. I got my start in competitive programming, and I still enjoy finding ways to turn a tricky problem into a graph problem. These days, I also work with machine learning and computer vision.
 
-🔍 Interested in interpretable AI for medical applications.
+## Competitive programming
 
-💡 Experienced in deep learning (PyTorch, TensorFlow), algorithm optimization, and software development.
+I won **two ICPC regional silver medals** and taught six sessions on competitive programming. 
+## Selected projects
 
-📂 Check out my projects: 
-
-## Research on Optimization and Problem Reduction of Network Maximum Flow Algorithms
-
-**Project Overview:**  
-This project delves into the network maximum flow problem, a pivotal combinatorial optimization challenge in graph theory. It begins by establishing the fundamental symbols and definitions of the maximum flow problem and then categorizes existing methods into two main approaches: **augmenting path algorithms** and **preflow-push algorithms**.
-
-For the augmenting path approaches, the project introduces the EK/Dinic algorithms and their optimizations, along with the MPM/ISAP variants and a comparative performance analysis. For preflow-push approaches, it focuses on analyzing the characteristics of the HLPP algorithm and proposes an improved Budget Algorithm to mitigate the "ping-pong effect", validated through extensive comparative experiments.
-
-Additionally, the project summarizes four common problem reduction paradigms:
-- Bipartite Graph Maximum Matching
-- Minimum-Cost Maximum Flow
-- Bipartite Graph Maximum Weight Matching
-- Minimum Cut Problem
-
-All implementations are done in C++ with comprehensive testing, making the project a valuable resource for both theoretical research and practical applications.
-
-**Tech Stack:**
-- C++  
-- Algorithm Optimization & Performance Testing
-
-[View Repository](https://github.com/SAA0817/Optimizing-Network-Maximum-Flow-Algorithms-and-Problem-Reduction)
-
-## Medical Image Segmentation Experiment with PaddleSeg
-
-**Project Overview:**
-This project focuses on testing the performance of various segmentation algorithms using PaddleSeg, an end-to-end image segmentation toolkit based on PaddlePaddle. It is designed to evaluate multiple segmentation models across key metrics such as accuracy, efficiency, and robustness in medical imaging tasks. By benchmarking a diverse range of pre-trained models and custom configurations, the project aims to identify optimal strategies for medical image segmentation, facilitating improvements in both research and practical applications.
-
-**Tech Stack:**
-- python
-- PaddlePaddle & PaddleSeg
-
-[View Repository](https://aistudio.baidu.com/projectdetail/6569322)
+| Project | What I built |
+| --- | --- |
+| [Maximum flow algorithms](https://github.com/SAA0817/Optimizing-Network-Maximum-Flow-Algorithms-and-Problem-Reduction) | Implemented five maximum flow algorithms in C++ and tested a change to HLPP to reduce how often adjacent nodes push flow back and forth. |
+| Hot subdwarf detection | Trained an SE-ResNet to identify hot subdwarf stars from LAMOST DR10 spectra and compared it with an SVM baseline. |
+| [Medical image segmentation](https://aistudio.baidu.com/projectdetail/6569322) | Used PaddleSeg to compare segmentation models on accuracy and inference speed. |
