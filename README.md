@@ -36,4 +36,3 @@ In my [maximum flow project](https://github.com/SAA0817/Optimizing-Network-Maxim
 ## Earlier work
 
 - **Hot subdwarf detection** — I compared an SE-ResNet with an SVM for identifying hot subdwarf stars in LAMOST DR10 spectra.
-- **[Medical image segmentation](https://aistudio.baidu.com/projectdetail/6569322)** — I used PaddleSeg to compare segmentation models on accuracy and inference speed.
