@@ -21,7 +21,7 @@ I’m a master’s student at NYU Courant working on **model interpretability an
 
 If a feature reliably detects red, can turning it up make the model say “red”? I tested color features from six sparse autoencoders trained with different random seeds. In the final test, **1,703 of 1,720** matched-norm interventions raised the target color’s share, yet **0 changed an answer**. Recoloring the object itself changed the answer in all 120 scenes.
 
-[Report](https://github.com/SAA0817/sae-color-steering/tree/main/docs/report) · [PDF](https://github.com/SAA0817/sae-color-steering/blob/main/docs/report/Junqi_Mao_Color_Features_Revised.pdf) · [Reproduce the analysis](https://github.com/SAA0817/sae-color-steering/blob/main/docs/reproduction.md) · [中文解读](https://github.com/SAA0817/sae-color-steering/blob/main/SAE-Final/README.md)
+[Report](https://github.com/SAA0817/sae-color-steering/tree/main/docs/report) · [PDF](https://github.com/SAA0817/sae-color-steering/blob/main/docs/report/Junqi_Mao_Color_Features_Revised.pdf) · [Reproduce the analysis](https://github.com/SAA0817/sae-color-steering/blob/main/docs/reproduction.md) · [中文解读](https://github.com/SAA0817/sae-color-steering/blob/main/README_zh.md)
 
 ### [Explanation-guided model repair](https://github.com/SAA0817/model-repair)
 
